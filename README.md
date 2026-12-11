@@ -1,18 +1,9 @@
-## Getting Started
+# Java 소켓 프로그래밍
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Java 네트워크 프로그래밍 학습 예제입니다.
 
-## Folder Structure
+- `src/EchoClient.java`, `EchoServer.java`, `EchoMTServer.java`: 에코 통신과 다중 스레드 서버
+- `src/ChatClient.java`, `ChatServer.java`, `src/Chat/`: 채팅 예제
+- `src/SendDatagram.java`, `ReceiveDatagram.java`: UDP 데이터그램 송수신
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+클라이언트·서버 예제는 대응하는 서버를 실행한 후 클라이언트를 실행합니다.
